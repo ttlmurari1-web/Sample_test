@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MURARI</title>
+</head>
+<body>
+<h1>WELCOME TO MURARI's PAGE</h1>
+</body>
+</html>
+
+
+
+<form action="/main/" method="POST">
+    {% csrf_token %}
+
+    <input type="text" name="name" placeholder="Enter your name">
+
+    <input type="password" name="password" placeholder="Enter your password">
+
+    <button type="submit">Submit</button>
+</form>
+
+
+

@@ -1,0 +1,22 @@
+<form action="/main/" method="POST">
+    {% csrf_token %}
+    {% load static %}
+
+<head>
+    <title>MURARI</title>
+    {% load static %}
+
+</head>
+
+    <h1>welcome to Murari's page</h1>
+    <img src="{% static 'car.png' %}" alt="Logo">
+    <input type="text" name="name" placeholder="Enter your name">
+
+    <input type="password" name="password" placeholder="Enter your password">
+
+    <button type="submit">Submit</button>
+</form>
+
+
+
+
